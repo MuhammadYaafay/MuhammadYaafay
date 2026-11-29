@@ -2,14 +2,14 @@
 
 # 👨‍💻 Muhammad Yaafay
 
-### Full Stack Developer • AI Agent Systems • Backend Specialist
+### Full Stack Developer • AI Agent Systems • Backend & Security Tooling
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=3B82F6&center=true&vCenter=true&random=false&width=650&lines=Building+AI-Powered+Scalable+Systems;Langchain+%7C+Multi-Agent+%7C+Vector+DBs;Node.js+%7C+NestJS+%7C+React+Native;Passionate+Developer+from+Pakistan+🇵🇰" alt="Typing SVG" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=3B82F6&center=true&vCenter=true&random=false&width=650&lines=Building+AI-Powered+Scalable+Systems;Langchain+%7C+Multi-Agent+%7C+RAG;Node.js+%7C+Python+%7C+React+Native;SAST+%2B+LLM+Triage+%7C+AWS+%7C+Kubernetes;Passionate+Developer+from+Pakistan+🇵🇰" alt="Typing SVG" />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammad-yaafay-0518122a6/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:muhammad.yaffay@gmail.com)
 [![Portfolio](https://img.shields.io/badge/Portfolio-1E90FF?style=for-the-badge&logo=vercel&logoColor=white)](https://yaafay-portfolio.vercel.app/)
-[![RESUME](https://img.shields.io/badge/RESUME-DC143C?style=for-the-badge&logo=resume&logoColor=white)](https://drive.google.com/uc?export=download&id=1A1zZL8HAvJ63RgbTe4EZGmVz_avhBt18)
+[![RESUME](https://img.shields.io/badge/RESUME-DC143C?style=for-the-badge&logo=resume&logoColor=white)](https://drive.google.com/uc?export=download&id=1ON8dq4mu-r06etNGNBfiGkuHiLKNSDDt)
 
 </div>
 
@@ -19,26 +19,28 @@
 
 ```javascript
 const yaafay = {
-    location: "Pakistan 🇵🇰",
-    role: "Full Stack Developer",
+    location: "Karachi, Pakistan 🇵🇰",
+    role: "Junior Software Engineer @ E-Tailing",
     specialization: [
         "Backend Development", 
         "AI Agent Systems", 
         "API Architecture",
-        "Multi-Agent Applications"
+        "Multi-Agent Applications",
+        "Security Tooling (SAST)"
     ],
-    currentFocus: "Building AI-powered scalable systems with Langchain",
-    askMeAbout: ["Node.js", "Express", "NestJS", "Langchain", "AI Agents"],
+    currentFocus: "OverWatch, my FYP: multi-scanner SAST with LLM triage",
+    askMeAbout: ["Node.js", "Express", "Langchain", "AI Agents", "Prompt Injection"],
     techStack: {
-        backend: ["Node.js", "Express.js", "NestJS", "Socket.io"],
-        frontend: ["React.js", "Next.js", "React Native", "Vue.js", "Tailwind CSS"],
+        backend: ["Node.js", "Express.js", "FastAPI", "Socket.io"],
+        frontend: ["React.js", "Next.js", "React Native", "Tailwind CSS"],
         databases: ["MongoDB", "MySQL", "PostgreSQL", "Vector Databases"],
-        aiML: ["Langchain", "OpenAI GPT-4", "Multi-Agent Systems", "Pinecone"],
-        orm: ["Prisma", "TypeORM", "Sequelize", "Mongoose"],
+        aiML: ["Langchain", "OpenAI GPT-4", "Multi-Agent Systems", "RAG", "Pinecone"],
+        orm: ["Prisma", "Sequelize", "Mongoose"],
+        cloud: ["AWS (EC2, Auto Scaling, RDS, S3, Bedrock)", "Docker", "Kubernetes", "CI/CD"],
         tools: ["Git", "Docker", "Postman", "JWT", "Linux", "RESTful APIs"],
         languages: ["JavaScript", "TypeScript", "C++", "SQL", "Python"]
     },
-    architecture: ["Microservices", "MVC", "Domain-Driven Design", "OOP"]
+    architecture: ["Microservices", "MVC", "REST APIs", "OOP"]
 };
 ```
 
@@ -49,10 +51,13 @@ const yaafay = {
 <div align="center">
 
 🎓 **Computer Software Engineering** @ NED University of Engineering & Technology  
+💼 **Junior Software Engineer** @ E-Tailing (2026 – Present)  
 💼 **Full Stack Developer Intern** @ Tribesell (Jul-Aug 2025)  
+🛡️ **Final Year Project:** OverWatch, LLM-assisted triage across Semgrep, CodeQL and SpotBugs  
+📄 **Research:** Prompt injection on AWS Bedrock agents • Conntrack attacks in Kubernetes  
 🤖 **AI Expertise:** Langchain Multi-Agent Systems, OpenAI GPT-4, Vector Databases  
 📱 **Mobile Dev:** React Native with AR/3D Visualization (Viro React)  
-🏗️ **Architecture:** Microservices, Domain-Driven Design, RESTful APIs
+🏗️ **Architecture:** Microservices, MVC, RESTful APIs
 
 </div>
 
@@ -65,7 +70,7 @@ const yaafay = {
 ### Backend & Server-Side
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![Socket.io](https://img.shields.io/badge/Socket.io-010101?style=for-the-badge&logo=socketdotio&logoColor=white)
 
 ### AI & Machine Learning
@@ -84,7 +89,6 @@ const yaafay = {
 
 ### ORM & Database Tools
 ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
-![TypeORM](https://img.shields.io/badge/TypeORM-FE0803?style=for-the-badge&logo=typeorm&logoColor=white)
 ![Sequelize](https://img.shields.io/badge/Sequelize-52B0E7?style=for-the-badge&logo=sequelize&logoColor=white)
 ![Mongoose](https://img.shields.io/badge/Mongoose-880000?style=for-the-badge&logo=mongoose&logoColor=white)
 
@@ -108,6 +112,13 @@ const yaafay = {
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 ![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
 ![Stripe](https://img.shields.io/badge/Stripe-008CDD?style=for-the-badge&logo=stripe&logoColor=white)
+![Zoho CRM](https://img.shields.io/badge/Zoho_CRM-E42527?style=for-the-badge&logo=zoho&logoColor=white)
+
+### Cloud & Security
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![Semgrep](https://img.shields.io/badge/Semgrep-2D2D2D?style=for-the-badge&logo=semgrep&logoColor=white)
+![CodeQL](https://img.shields.io/badge/CodeQL-2F4F4F?style=for-the-badge&logo=github&logoColor=white)
 
 </div>
 
@@ -126,17 +137,18 @@ const myCurrentFocus: CurrentProjects = {
   learning: [
     "Advanced Langchain patterns and multi-agent architectures",
     "Vector databases and semantic search optimization",
-    "Microservices with NestJS and domain-driven design"
+    "LLM agent security: prompt injection and IAM-scoped tools"
   ],
   building: [
     "AI-powered applications with Langchain and GPT-4",
+    "OverWatch: a multi-scanner SAST pipeline with LLM triage",
     "Full-stack React Native apps with AR/3D visualization",
     "Scalable REST APIs with Node.js and TypeScript"
   ],
   exploring: [
     "RAG (Retrieval Augmented Generation) systems",
     "Autonomous AI agents with tool integration",
-    "Real-time data processing with Socket.io and Redis"
+    "Container security on Kubernetes"
   ]
 };
 ```
@@ -147,14 +159,28 @@ const myCurrentFocus: CurrentProjects = {
 
 <div align="center">
 
-### 🤖 AI Business Idea Generator (Tribesell Internship)
-**Tech Stack:** `MERN` `Langchain` `OpenAI GPT-4` `Multi-Agent System` `MongoDB`
+### 🛡️ OverWatch - LLM-Assisted SAST Triage (Final Year Project, private repo)
+**Tech Stack:** `Python` `Docker` `Semgrep` `CodeQL` `SpotBugs + FindSecBugs` `Qwen`
 
-Built an automated business idea generation platform processing 500+ Reddit posts daily with 85% accuracy. Engineered multi-agent AI pipeline that reduced ideation time by 70%, deployed with 99.5% uptime.
+Studies whether an LLM triages security alerts better when it sees evidence from several scanners. I built the tool pipeline: three scanners run on Java code in Docker, and their alerts are normalized and matched across tools. Tested on OWASP Benchmark (2,740 cases) and CWE-Bench-Java.
 
 ---
 
-### 🪑 HomeFit-AR - Multi-vendor Augmented Reality Marketplace
+### 🔐 Prompt Injection vs. AI Agents on AWS (Research, first author)
+**Tech Stack:** `Amazon Bedrock` `AWS IAM` `Amazon S3` `Open WebUI` `Python`
+
+Attacked a self-hosted AI assistant with indirect prompt injection across 9 Bedrock models and 11,000+ trials. Enforcement outside the model (a tool broker or per-user IAM roles) stopped every attack we tested.
+
+---
+
+### 🤖 AI Business Idea Generator (Tribesell Internship)
+**Tech Stack:** `MERN` `Langchain` `OpenAI GPT-4` `Multi-Agent System` `MongoDB`
+
+Built a multi-agent platform that reads 500+ Reddit posts a day, pulls out real pain points and turns them into business ideas and landing pages. Node.js/Express backend with JWT auth, deployed on Render.
+
+---
+
+### 🪑 HomeFit-AR - Multi-vendor Augmented Reality Marketplace (team project)
 **Tech Stack:** `React Native` `Node.js` `MySQL` `Prisma` `Stripe` `AR/3D` `Tencent Hunyuan 3D`
 
 Full-stack multi-vendor marketplace with AR/3D product visualization. Integrated automated 3D model generation, secure payments with Stripe Connect, and comprehensive admin dashboards with role-based access control.
@@ -164,7 +190,7 @@ Full-stack multi-vendor marketplace with AR/3D product visualization. Integrated
 ### ✈️ JetStream - Airline Management System
 **Tech Stack:** `Next.js` `Express.js` `MySQL` `Sequelize` `Tailwind CSS`
 
-Production-ready booking platform with microservices architecture. Real-time flight search across 10,000+ flights with dynamic pricing, achieving 95+ Lighthouse performance score and 35% faster API response times.
+Booking platform split into Flight and Booking microservices that talk over HTTP, with seat selection, a Next.js front end, scheduled booking jobs (node-cron) and Winston logging.
 
 </div>
 
@@ -182,15 +208,15 @@ Production-ready booking platform with microservices architecture. Real-time fli
 
 <div align="center">
 
-I'm always interested in collaborating on exciting projects or discussing backend architecture and best practices!
+Open to backend, full-stack and AI automation roles, in Karachi or remote. Happy to talk about backend design, AI agents or security tooling.
 
 **Feel free to reach out:**
 
 📧 **Email:** [muhammad.yaffay@gmail.com](mailto:muhammad.yaffay@gmail.com)
 
-💼 **LinkedIn:** [muhammadyaafay](https://www.linkedin.com/in/muhammad-yaafay-0518122a6/)
+💼 **LinkedIn:** [muhammad-yaafay](https://www.linkedin.com/in/muhammad-yaafay-0518122a6/)
 
-🌐 **Portfolio:** [muhammadyaafay.github.io](https://yaafay-portfolio.vercel.app/)
+🌐 **Portfolio:** [yaafay-portfolio.vercel.app](https://yaafay-portfolio.vercel.app/)
 
 💻 **LeetCode:** [muhammadyaafay](https://www.leetcode.com/muhammadyaafay)
 
