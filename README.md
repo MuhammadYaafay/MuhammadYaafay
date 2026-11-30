@@ -189,6 +189,15 @@ Full-stack multi-vendor marketplace with AR/3D product visualization. Integrated
 
 ---
 
+### 🌱 GreenBuddy - AI Plant Care App (team project)
+**Tech Stack:** `FastAPI` `Python` `Gemini` `LangChain` `Pinecone` `MongoDB` `PyTorch` `React Native`
+
+Plant care app with disease scanning from a photo and an AI chat that answers from a plant-care knowledge base. The FastAPI backend combines an EfficientNet-B0 plant model with Gemini, using RAG over Pinecone for the chat, with MongoDB for users, plants and care schedules.
+
+🔗 [Backend repo](https://github.com/MuhammadYaafay/GreenBuddy_AI-Backend) · [Mobile app repo](https://github.com/MuhammadYaafay/GreenBuddy_AI)
+
+---
+
 ### ✈️ JetStream - Airline Management System
 **Tech Stack:** `Next.js` `Express.js` `MySQL` `Sequelize` `Tailwind CSS`
 
