@@ -185,12 +185,16 @@ Built a multi-agent platform that reads 500+ Reddit posts a day, pulls out real 
 
 Full-stack multi-vendor marketplace with AR/3D product visualization. Integrated automated 3D model generation, secure payments with Stripe Connect, and comprehensive admin dashboards with role-based access control.
 
+🔗 [View repo](https://github.com/MuhammadYaafay/HomeFit-AR)
+
 ---
 
 ### ✈️ JetStream - Airline Management System
 **Tech Stack:** `Next.js` `Express.js` `MySQL` `Sequelize` `Tailwind CSS`
 
 Booking platform split into Flight and Booking microservices that talk over HTTP, with seat selection, a Next.js front end, scheduled booking jobs (node-cron) and Winston logging.
+
+🔗 [API repo](https://github.com/MuhammadYaafay/JetStream-Airline_Management_System_MicroServices_API) · [UI repo](https://github.com/MuhammadYaafay/JetStream-Airline_Management_System_UI)
 
 </div>
 
