@@ -51,7 +51,7 @@ const yaafay = {
 <div align="center">
 
 🎓 **Computer Software Engineering** @ NED University of Engineering & Technology  
-💼 **Software Engineering Intern** @ Ismail Industries Limited (Oct-Dec 2026)  
+💼 **Backend Software Engineering Intern AI Engineering Intern** @ Ismail Industries Limited (Oct-Dec 2026)  
 💼 **Junior Software Engineer** @ E-Tailing (2026 – Present)  
 💼 **Full Stack Developer Intern** @ Tribesell (Jul-Aug 2025)  
 🛡️ **Final Year Project:** OverWatch, LLM-assisted triage across Semgrep, CodeQL and SpotBugs  
