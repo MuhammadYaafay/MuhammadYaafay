@@ -31,7 +31,7 @@ const yaafay = {
     currentFocus: "OverWatch, my FYP: multi-scanner SAST with LLM triage",
     askMeAbout: ["Node.js", "Express", "Langchain", "AI Agents", "Prompt Injection"],
     techStack: {
-        backend: ["Node.js", "Express.js", "FastAPI", "Socket.io"],
+        backend: ["Node.js", "Express.js", "FastAPI", "Laravel", "Socket.io"],
         frontend: ["React.js", "Next.js", "React Native", "Tailwind CSS"],
         databases: ["MongoDB", "MySQL", "PostgreSQL", "Vector Databases"],
         aiML: ["Langchain", "OpenAI GPT-4", "Multi-Agent Systems", "RAG", "Pinecone"],
