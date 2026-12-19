@@ -20,7 +20,7 @@
 ```javascript
 const yaafay = {
     location: "Karachi, Pakistan 🇵🇰",
-    role: "Junior Software Engineer @ E-Tailing",
+    role: "AI & Backend Engineer Intern @ Ismail Industries",
     specialization: [
         "Backend Development", 
         "AI Agent Systems", 
@@ -52,7 +52,7 @@ const yaafay = {
 
 🎓 **Computer Software Engineering** @ NED University of Engineering & Technology  
 💼 **AI & Backend Engineer Intern** @ Ismail Industries Limited (Oct-Dec 2026)  
-💼 **Junior Software Engineer** @ E-Tailing (2026 – Present)  
+💼 **Junior Software Engineer** @ E-Tailing (Mar–Oct 2026)  
 💼 **Full Stack Developer Intern** @ Tribesell (Jul-Aug 2025)  
 🛡️ **Final Year Project:** OverWatch, LLM-assisted triage across Semgrep, CodeQL and SpotBugs  
 📄 **Research:** Prompt injection on AWS Bedrock agents • Conntrack attacks in Kubernetes  
