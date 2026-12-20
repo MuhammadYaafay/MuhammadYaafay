@@ -9,7 +9,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammad-yaafay-0518122a6/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:muhammad.yaffay@gmail.com)
 [![Portfolio](https://img.shields.io/badge/Portfolio-1E90FF?style=for-the-badge&logo=vercel&logoColor=white)](https://yaafay-portfolio.vercel.app/)
-[![RESUME](https://img.shields.io/badge/RESUME-DC143C?style=for-the-badge&logo=resume&logoColor=white)](https://drive.google.com/uc?export=download&id=1ON8dq4mu-r06etNGNBfiGkuHiLKNSDDt)
+[![RESUME](https://img.shields.io/badge/RESUME-DC143C?style=for-the-badge&logo=resume&logoColor=white)](https://yaafay-portfolio.vercel.app/Muhammad_Yaafay_CV.pdf)
 
 </div>
 
